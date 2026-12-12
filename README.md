@@ -1,6 +1,7 @@
 # PDF Chatbot Using RAG
 An AI-powered PDF Question Answering Chatbot built using Retrieval-Augmented Generation (RAG).
 
+
 ## Technologies Used
 Python
 
@@ -15,6 +16,7 @@ HuggingFace Embeddings
 FAISS
 
 PyPDFLoader
+
 
 ## Features
 Upload PDF documents
@@ -31,6 +33,7 @@ Generate answers using Google Gemini
 
 Display source page numbers
 
+
 ## How to Run
 1. Clone this repository.
 
@@ -43,12 +46,14 @@ Display source page numbers
 4. Run the application.
     streamlit run app.py
 
+
 ## Project Structure
 app.py – Streamlit frontend
 
 rag.py – RAG backend
 
 requirements.txt – Dependencies
+
 
 ## Author
 Mahesh Reddy
