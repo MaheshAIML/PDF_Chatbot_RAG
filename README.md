@@ -33,7 +33,9 @@ Display source page numbers
 
 ## Project Structure
 app.py – Streamlit frontend
+
 rag.py – RAG backend
+
 requirements.txt – Dependencies
 
 ## Author
