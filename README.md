@@ -12,11 +12,17 @@ PyPDFLoader
 
 ## Features
 Upload PDF documents
+
 Extract and split PDF text into chunks
+
 Generate embeddings using HuggingFace
+
 Store embeddings using FAISS
+
 Retrieve relevant information using similarity search
+
 Generate answers using Google Gemini
+
 Display source page numbers
 
 ## How to Run
