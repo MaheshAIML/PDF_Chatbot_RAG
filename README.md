@@ -3,11 +3,17 @@ An AI-powered PDF Question Answering Chatbot built using Retrieval-Augmented Gen
 
 ## Technologies Used
 Python
+
 Streamlit
+
 LangChain
+
 Google Gemini
+
 HuggingFace Embeddings
+
 FAISS
+
 PyPDFLoader
 
 ## Features
